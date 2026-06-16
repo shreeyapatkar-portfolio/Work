@@ -1,18 +1,27 @@
-# Current State
+# Current Work State
 
-## What has been done
-- **Data Integration**: Successfully migrated and converted `projects.json` from the D: drive to `projects.js` in the workspace, dynamically populating the "Brands" section with real imagery.
-- **Hero Personalization**: Updated the Hero section with Shreeya Patkar's name, a customized introductory paragraph, a 3D avatar (seamlessly blended into the background), and a "Download Resume/CV" button. Removed dummy badges and extra lines.
-- **Brand Carousels**: Transformed the static brand grid into dynamic, horizontal swipeable carousels. Added elegant next/previous floating navigation buttons.
-- **Lightbox Navigation**: Enhanced the Lightbox to support navigating back and forth through a brand's media gallery directly from within the full-screen view (via on-screen buttons or keyboard arrows). Supports both images and video playback.
-- **About & Journey Section**: Built a personalized "About" section featuring a headshot and intro text. Developed a brand-new, vertically stacked "Professional Journey" timeline detailing 5+ years of work experience at companies like SOGOLYTICS, SPAG Finn Partners, Pixfox Media, and Octa Health.
-- **Navigation & Icons**: Replaced generic social icons with functional LinkedIn and Email links.
+## Last Session: 2026-06-15
 
-## Current Status
-- The website is now fully personalized with Shreeya's data, imagery, and professional background. 
-- All major interactive components (Carousels, Lightbox, Scroll Reveals) are fully functional and polished.
+## Completed Tasks
+- [x] Changed website section images to use files from `website/` folder
+- [x] Set website images to 16:9 aspect ratio
+- [x] Set image sequence: Why Sogo Survey → SogoCX → WTTC Homepage → WTTC Article Page → Naveen Diesel → 1441 Pizzeria → Ambitious One
+- [x] Added "Click here" links to all website images
+- [x] Added hover overlay (white 89% opacity patch) with name + click button — Website Design section only
+- [x] Updated Sogolytics section with all images from folder and subfolders (removed stale GA0x.jfif refs, added Idea_*, Fitness Carousel, Retention Carousel)
+- [x] Restricted hover overlay to Website Design section only
 
-## Next Steps / Pending
-1. **Resume Link**: The "Download Resume/CV" button currently lacks an actual PDF file to link to.
-2. **Contact Form**: The Contact section remains generic and needs functional logic (e.g., mailto or form submission endpoint) if the user wishes to receive messages directly.
-3. **General Polish**: User testing to ensure all brand folders and images referenced in `projects.js` exist in the expected local paths without broken links.
+## Pending / In Progress
+- [ ] **Mobile fix for Website Design section**: On mobile (≤768px), remove white hover patch and instead show the image name + "Click here" button statically **below** each image. This requires CSS changes in `styles.css` inside the `@media (max-width: 768px)` block.
+
+## Screenshot Evidence
+- Mobile screenshot shows white overlay still visible on mobile — fix needed in CSS.
+
+## Next Steps
+1. In `styles.css`, inside `@media (max-width: 768px)`:
+   - Hide `.brand-image.website-image .brand-overlay` (set `display: none`)
+   - Change `.brand-image.website-image` to `overflow: visible` and add flex column layout
+   - Render `.brand-name` and `.brand-btn` as static elements below the image
+   - OR: restructure the overlay to be `position: static` on mobile
+
+2. Alternative approach: In `script.js`, wrap the website image in a `.website-card` container that stacks image + overlay-info vertically on mobile via CSS.

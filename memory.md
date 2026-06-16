@@ -1,23 +1,48 @@
-# Project Memory
+# Portfolio Project Memory
 
-## Overview
-This project is a Graphic Designer Portfolio Website for **Shreeya Patkar** (Senior Graphic Designer). The goal is to showcase her creative works, brand collaborations, and professional journey in a modern, single-page application format.
+## Project
+- **Location:** `/Users/shreeyapatkar/Downloads/Sr.Graphic Design data 2/`
+- **Type:** Static HTML/CSS/JS portfolio website
 
-## Tech Stack
-- **HTML5**: Semantic structure.
-- **CSS3**: Vanilla CSS with modern aesthetics (glassmorphism, smooth gradients, CSS variables for theming, CSS scroll snap, flexbox grids).
-- **JavaScript (Vanilla)**: DOM manipulation, smooth scrolling, dynamic data fetching from JS objects, advanced lightbox navigation, horizontal carousels, mobile menu, and scroll reveal animations.
+## Key Files
+- `index.html` — Main entry point
+- `script.js` — Dynamic rendering of brand/project grid, lightbox, carousel
+- `styles.css` — All CSS styles
+- `projects.js` — Project data (media arrays, titles)
+- `projects.json` — Mirror of projects.js data
 
-## Project Structure & Architecture
-The portfolio operates out of `C:\Users\OMEN\Downloads\Sr.Graphic Design data\`.
-- `index.html`: The single-page template containing sections for Hero, Brands (Collaborations), About, Professional Journey, and Contact.
-- `styles.css`: The styling engine featuring a dark/light mode adaptable palette, responsive media queries, and sophisticated animations (parallax, float, reveal).
-- `script.js`: Handles interactivity. Key features include dynamic loading of brand carousels, custom lightbox with next/prev navigation (both mouse and keyboard), scroll-triggered reveals, and smooth scrolling.
-- `projects.js`: A JS file containing the `projectsData` array, which maps out media (images/videos) for each brand. This replaced a local `.json` file to bypass browser CORS restrictions when loading local files.
+## Website Design Section
+Images are in `website/` folder, displayed at **16:9 aspect ratio**.
 
-## Key Features
-- **Dynamic Brand Carousels**: The Brands section dynamically renders horizontal, swipeable carousels using CSS scroll-snap. Carousels auto-hide/show navigation arrows.
-- **Advanced Lightbox**: Clicking media opens a full-screen lightbox. It supports both images and videos and allows seamless next/previous navigation through a brand's gallery without closing the overlay.
-- **Hero Section**: Left-aligned intro text paired with a seamlessly blended 3D avatar on the right, featuring a download CV button.
-- **Professional Journey**: A custom-designed vertical timeline detailing Shreeya's past roles, companies, and achievements.
-- **Navigation**: Clean top navbar with working social links (LinkedIn, Email).
+### Image Order & Links
+1. **Why Sogo Survey** → https://www.sogolytics.com/online-survey-maker/why-sogosurvey/
+2. **SogoCX** → https://www.sogolytics.com/enterprise-cx-platform/
+3. **WTTC Homepage** → `website/website.html/WTTC Website Homepage-1.html`
+4. **WTTC Article Page** → `website/website.html/Article_webpage_redesign_02.html`
+5. **Naveen Diesel** → https://www.behance.net/gallery/202210967/Naveen-Diesel-carcare-service-app
+6. **1441 Pizzeria** → `website/website.html/1441_Pizzeria_website-1.html`
+7. **Ambitious One** → `website/website.html/Ambitious One Fitness_website.html`
+
+### Hover Overlay (Website Design section only)
+- White patch at **89% opacity** fades in on hover
+- Bottom-left: **image name** + **"Click here" button**
+- Button: black text, blue (`var(--accent)`) outline → fills blue with white text on hover
+- On mobile: overlay removed, name + button pushed **below** the image (TODO: not yet implemented in CSS)
+
+## Sogolytics Section
+Updated to include all files from `Sogolytics/` folder:
+- Root-level images: Consumer Brands, Content_02, Content_07, Credit_Union (3), Idea_01 (2), Idea_02 (2), Idea_03, Star Wars Day, reminder gif (video)
+- Subfolder `Fitness use Carousel/`: 01–06.jfif
+- Subfolder `The Future of Customer Retention_carousel/`: Slide_01–Slide_07.jpg
+
+## CSS Classes
+- `.brand-image` — base grid item (1:1 ratio)
+- `.brand-image.website-image` — 16:9 ratio, wider flex basis
+- `.brand-overlay` — hover white overlay (Website Design only)
+- `.brand-name` — project name shown in overlay
+- `.brand-btn` — "Click here" button in overlay
+
+## JS Logic (script.js)
+- `loadBrands()` renders all brand sections dynamically
+- Overlay HTML only injected when `brand.title === 'Website Design'`
+- Click handler: if `data-link` attribute exists → `window.open(link, '_blank')`, else → lightbox

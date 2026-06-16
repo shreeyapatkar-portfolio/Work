@@ -217,33 +217,28 @@
                 "type": "image"
             },
             {
-                "path": "Sogolytics/GA01.jfif",
-                "name": "GA01.jfif",
+                "path": "Sogolytics/Idea_01_option_01 copy.jpg",
+                "name": "Idea_01_option_01 copy.jpg",
                 "type": "image"
             },
             {
-                "path": "Sogolytics/GA02.jfif",
-                "name": "GA02.jfif",
+                "path": "Sogolytics/Idea_01_option_02 copy.jpg",
+                "name": "Idea_01_option_02 copy.jpg",
                 "type": "image"
             },
             {
-                "path": "Sogolytics/GA03.jfif",
-                "name": "GA03.jfif",
+                "path": "Sogolytics/Idea_02_option_01 copy.jpg",
+                "name": "Idea_02_option_01 copy.jpg",
                 "type": "image"
             },
             {
-                "path": "Sogolytics/GA04.jfif",
-                "name": "GA04.jfif",
+                "path": "Sogolytics/Idea_02_option_02 copy.jpg",
+                "name": "Idea_02_option_02 copy.jpg",
                 "type": "image"
             },
             {
-                "path": "Sogolytics/GA05.jfif",
-                "name": "GA05.jfif",
-                "type": "image"
-            },
-            {
-                "path": "Sogolytics/GA06.jfif",
-                "name": "GA06.jfif",
+                "path": "Sogolytics/Idea_03_option_03.jpg",
+                "name": "Idea_03_option_03.jpg",
                 "type": "image"
             },
             {
@@ -254,6 +249,71 @@
             {
                 "path": "Sogolytics/Star Wars Day_4th_May_26 -02.jpg",
                 "name": "Star Wars Day_4th_May_26 -02.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/Fitness use Carousel/01.jfif",
+                "name": "01.jfif",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/Fitness use Carousel/02.jfif",
+                "name": "02.jfif",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/Fitness use Carousel/03.jfif",
+                "name": "03.jfif",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/Fitness use Carousel/04.jfif",
+                "name": "04.jfif",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/Fitness use Carousel/05.jfif",
+                "name": "05.jfif",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/Fitness use Carousel/06.jfif",
+                "name": "06.jfif",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_01 2.jpg",
+                "name": "Slide_01 2.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_02 2.jpg",
+                "name": "Slide_02 2.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_03 2.jpg",
+                "name": "Slide_03 2.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_04 2.jpg",
+                "name": "Slide_04 2.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_05 2.jpg",
+                "name": "Slide_05 2.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_06 2.jpg",
+                "name": "Slide_06 2.jpg",
+                "type": "image"
+            },
+            {
+                "path": "Sogolytics/The Future of Customer Retention_carousel/Slide_07 2.jpg",
+                "name": "Slide_07 2.jpg",
                 "type": "image"
             }
         ],
@@ -612,44 +672,46 @@
     {
         "media": [
             {
-                "path": "Website Design/SogoCX_webpage.pdf",
-                "name": "SogoCX_webpage.pdf",
-                "type": "pdf"
+                "path": "website/Why Sogo Survey-100.jpg",
+                "name": "Why Sogo Survey-100.jpg",
+                "type": "image",
+                "link": "https://www.sogolytics.com/online-survey-maker/why-sogosurvey/"
             },
             {
-                "path": "Website Design/SogoCX_webpage_banner.png",
-                "name": "SogoCX_webpage_banner.png",
-                "type": "image"
+                "path": "website/SogoCX-100.jpg",
+                "name": "SogoCX-100.jpg",
+                "type": "image",
+                "link": "https://www.sogolytics.com/enterprise-cx-platform/"
             },
             {
-                "path": "Website Design/website_april_07.jpg",
-                "name": "website_april_07.jpg",
-                "type": "image"
+                "path": "website/WTTC-100.jpg",
+                "name": "WTTC-100.jpg",
+                "type": "image",
+                "link": "website/website.html/WTTC Website Homepage-1.html"
             },
             {
-                "path": "Website Design/Why SogoSurvey.pdf",
-                "name": "Why SogoSurvey.pdf",
-                "type": "pdf"
+                "path": "website/WTTC Article Page-100.jpg",
+                "name": "WTTC Article Page-100.jpg",
+                "type": "image",
+                "link": "website/website.html/Article_webpage_redesign_02.html"
             },
             {
-                "path": "Website Design/Why SogoSurvey_banner.png",
-                "name": "Why SogoSurvey_banner.png",
-                "type": "image"
+                "path": "website/Naveen Diesel Mobile App-100.jpg",
+                "name": "Naveen Diesel Mobile App-100.jpg",
+                "type": "image",
+                "link": "https://www.behance.net/gallery/202210967/Naveen-Diesel-carcare-service-app"
             },
             {
-                "path": "Website Design/WTTC Website Homepage_2nd_July_25-02.jpg",
-                "name": "WTTC Website Homepage_2nd_July_25-02.jpg",
-                "type": "image"
+                "path": "website/1441 Pizzeria-100.jpg",
+                "name": "1441 Pizzeria-100.jpg",
+                "type": "image",
+                "link": "website/website.html/1441_Pizzeria_website-1.html"
             },
             {
-                "path": "Website Design/WTTC_Article_webpage_redesign.pdf",
-                "name": "WTTC_Article_webpage_redesign.pdf",
-                "type": "pdf"
-            },
-            {
-                "path": "Website Design/WTTC_Article_webpage_redesign_banner.png",
-                "name": "WTTC_Article_webpage_redesign_banner.png",
-                "type": "image"
+                "path": "website/Ambitious One-100.jpg",
+                "name": "Ambitious One-100.jpg",
+                "type": "image",
+                "link": "website/website.html/Ambitious One Fitness_website.html"
             }
         ],
         "title": "Website Design"

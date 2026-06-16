@@ -785,6 +785,12 @@ textarea {
   scroll-snap-align: start;
 }
 
+.brand-image.website-image {
+  aspect-ratio: 16 / 9;
+  flex: 0 0 calc(40% - 15px);
+  min-width: 350px;
+}
+
 .brand-image img,
 .brand-image video {
   width: 100%;
@@ -809,6 +815,65 @@ textarea {
 
 .brand-image:hover::after {
   border-color: var(--accent);
+}
+
+.brand-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.89);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 24px;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-smooth);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.brand-image:hover .brand-overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 12px;
+  transform: translateY(10px);
+  transition: transform 0.4s var(--ease-smooth);
+}
+
+.brand-image:hover .brand-name {
+  transform: translateY(0);
+}
+
+.brand-btn {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #000;
+  background: transparent;
+  border: 2px solid var(--accent);
+  padding: 8px 20px;
+  border-radius: var(--radius-full);
+  transition: all 0.3s var(--ease-smooth);
+  transform: translateY(10px);
+  cursor: pointer;
+}
+
+.brand-image:hover .brand-btn {
+  transform: translateY(0);
+  transition-delay: 0.05s;
+}
+
+.brand-btn:hover {
+  background: var(--accent);
+  color: #fff;
 }
 
 /* ===== ABOUT SECTION ===== */

@@ -1,28 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Shreeya Patkar — Senior Graphic Designer with 5+ years of experience delivering brand communication and campaign assets." />
-  <meta name="keywords" content="Shreeya Patkar, graphic designer, portfolio, branding, design" />
-  <meta property="og:title" content="Shreeya Patkar — Senior Graphic Designer" />
-  <meta property="og:description" content="Senior Graphic Designer with 5+ years of experience in brand communication, social media campaigns, and B2B marketing collateral." />
-  <title>Shreeya Patkar — Senior Graphic Designer</title>
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body data-page="home">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shreeya Patkar — Senior Graphic Designer with 5+ years of experience delivering brand communication and campaign assets." />
+    <meta name="keywords" content="Shreeya Patkar, graphic designer, portfolio, branding, design" />
+    <meta property="og:title" content="Shreeya Patkar — Senior Graphic Designer" />
+    <meta property="og:description" content="Senior Graphic Designer with 5+ years of experience in brand communication, social media campaigns, and B2B marketing collateral." />
+    <title>Shreeya Patkar — Senior Graphic Designer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
 
-  <!-- ===== NAVIGATION ===== -->
-  <nav class="nav" id="navbar">
-    <div class="nav-inner">
-      <div class="nav-links">
-        <a href="index.html" data-nav="home" class="active">Home</a>
-        <a href="brands.html" data-nav="brands">Brands</a>
-        <a href="about.html" data-nav="about">About</a>
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="nav" id="navbar">
+      <div class="nav-inner">
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="brands.html">Brands</a>
+          <a href="about.html">About</a>
+        </div>
+        <div class="nav-social">
+          <a href="https://www.linkedin.com/in/shreeya-patkar-bab824167" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="mailto:shreeyapatkar.work@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
       </div>
+    </nav>
 
-      <div class="nav-social">
-        <a href="https://www.linkedin.com/in/shreeya-patkar-bab824167" target="_blank" aria-label="LinkedIn">
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="brands.html">Brands</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Hi, I'm <span>Shreeya Patkar</span></h1>
+          <p>A Senior Graphic Designer with 5+ years of experience delivering brand communication and campaign assets.</p>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+            <a href="brands.html" class="hero-cta" id="viewWorkBtn">
+              View My Work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="cv.png" download="Shreeya_Patkar_CV.png" class="hero-cta" id="downloadCvBtn" style="background: transparent; color: var(--accent); border: 2px solid var(--accent); box-shadow: none;">
+              Download CV
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-image reveal reveal-delay-2">
+          <img src="Shreeya Patkar_3D illustration.png" alt="Shreeya Patkar 3D Illustration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/shreeya-patkar-bab824167" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
             <rect x="2" y="9" width="4" height="12"></rect>
@@ -36,80 +98,17 @@
           </svg>
         </a>
       </div>
+      <p>&copy; 2026 Shreeya Patkar. All rights reserved.</p>
+    </footer>
 
-      <div class="hamburger" id="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-    </div>
-  </nav>
+    <!-- ===== BACK TO TOP ===== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
 
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html" data-nav="home" onclick="closeMobileMenu()">Home</a>
-    <a href="brands.html" data-nav="brands" onclick="closeMobileMenu()">Brands</a>
-    <a href="about.html" data-nav="about" onclick="closeMobileMenu()">About</a>
-  </div>
-
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero" id="home">
-    <div class="hero-inner">
-      <div class="hero-content">
-        <h1>Hi, I'm <span>Shreeya Patkar</span></h1>
-        <p>A Senior Graphic Designer with 5+ years of experience delivering brand communication and campaign assets.</p>
-        <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-          <a href="brands.html" class="hero-cta" id="viewWorkBtn">
-            View My Work
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"/>
-              <polyline points="12 5 19 12 12 19"/>
-            </svg>
-          </a>
-          <a href="cv.png" download="Shreeya_Patkar_CV.png" class="hero-cta" id="downloadCvBtn" style="background: transparent; color: var(--accent); border: 2px solid var(--accent); box-shadow: none;">
-            Download CV
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-      <div class="hero-image reveal reveal-delay-2">
-        <img src="Shreeya Patkar_3D illustration.png" alt="Shreeya Patkar 3D Illustration" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="footer-social">
-      <a href="https://www.linkedin.com/in/shreeya-patkar-bab824167" target="_blank" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-          <rect x="2" y="9" width="4" height="12"></rect>
-          <circle cx="4" cy="4" r="2"></circle>
-        </svg>
-      </a>
-      <a href="mailto:shreeyapatkar.work@gmail.com" aria-label="Email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-          <polyline points="22,6 12,13 2,6"></polyline>
-        </svg>
-      </a>
-    </div>
-    <p>&copy; 2026 Shreeya Patkar. All rights reserved.</p>
-  </footer>
-
-  <!-- ===== BACK TO TOP ===== -->
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <line x1="12" y1="19" x2="12" y2="5"/>
-      <polyline points="5 12 12 5 19 12"/>
-    </svg>
-  </button>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script-home.js"></script>
+  </body>
 </html>
